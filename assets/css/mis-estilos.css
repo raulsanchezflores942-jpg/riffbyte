@@ -1,0 +1,94 @@
+:root {
+  --fondo: #121212;
+  --fondo-claro: #1e1e1e;
+  --acento: #e63946;
+  --acento-hover: #ff5964;
+  --texto: #e8e8e8;
+}
+
+body, input, select, textarea {
+  font-family: 'Inter', sans-serif !important;
+  color: var(--texto);
+}
+
+h1, h2, h3, h4, #nav > ul > li > a {
+  font-family: 'Oswald', sans-serif !important;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+body, #page-wrapper, #main { background: var(--fondo) !important; }
+
+#header { background: var(--fondo-claro) !important; }
+#intro { background: var(--fondo-claro) !important; }
+#footer { background: var(--fondo-claro) !important; }
+.box { background: var(--fondo-claro) !important; }
+
+h1, h2, h3, h4, p, li { color: var(--texto) !important; }
+
+a { color: var(--acento); }
+a:hover { color: var(--acento-hover) !important; }
+
+#header h1 a { color: var(--acento) !important; }
+#nav > ul > li.current > a,
+#nav > ul > li:hover > a {
+  color: #fff !important;
+  background: var(--acento) !important;
+}
+.button, input[type="submit"] {
+  background: var(--acento) !important;
+  color: #fff !important;
+  box-shadow: none !important;
+}
+.button:hover { background: var(--acento-hover) !important; }
+#intro section::before,
+#intro section::after,
+#intro .row > div::before,
+#intro .row > div::after {
+  display: none !important;
+}
+
+#intro .icon.featured,
+#intro .icon.featured.alt,
+#intro .icon.featured.alt2 {
+  background-color: var(--acento) !important;
+  color: #fff !important;
+}
+#main,
+#main .container,
+#main section,
+#main .box,
+#main .box header,
+#main .box footer {
+  background: var(--fondo-claro) !important;
+  color: var(--texto) !important;
+}
+
+#main h2,
+#main h3,
+#main p,
+#main li,
+#main header p {
+  color: var(--texto) !important;
+}
+
+#main .box {
+  border: 1px solid #333 !important;
+  box-shadow: none !important;
+}
+
+#main .button.alt {
+  background: transparent !important;
+  border: 1px solid var(--acento) !important;
+  color: var(--acento) !important;
+}
+
+#main .button.alt:hover {
+  background: var(--acento) !important;
+  color: #fff !important;
+}
+header.major h2,
+header.major h2 span {
+  background: var(--fondo) !important;
+  color: var(--acento) !important;
+}
